@@ -189,7 +189,7 @@ export default function ContactPage() {
                     <div className="flex flex-col gap-2">
                       <label className="text-xs font-semibold uppercase tracking-widest text-[#2B180A]/70 ml-2">Project Type</label>
                       <div className="flex flex-wrap gap-3">
-                        {['Web Development', 'Mobile App', 'UI/UX Design', 'AI Integration', 'Other'].map((type) => (
+                        {['Web Development', 'Mobile App', 'Desktop Application', 'AI Integration', 'Other'].map((type) => (
                           <label key={type} className="cursor-pointer">
                             <input 
                               type="radio" 

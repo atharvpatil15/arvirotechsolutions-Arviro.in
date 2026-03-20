@@ -24,10 +24,10 @@ const servicesList = [
     tags: ["iOS", "Android", "React Native", "Flutter"]
   },
   {
-    title: "UI/UX & Product Design",
-    description: "Breathtaking aesthetics paired with intuitive user experiences. We design interfaces that are not only beautiful but also highly functional.",
+    title: "Desktop Application",
+    description: "We build powerful, high-performance desktop applications for Windows, macOS, and Linux using modern technologies like Electron and C#.",
     image: "/Images/landing/6.png",
-    tags: ["Wireframing", "Prototyping", "Design Systems"]
+    tags: ["Cross-Platform", "Performance", "Enterprise"]
   },
   {
     title: "AI & Machine Learning",

@@ -165,8 +165,7 @@ export default function Contact({ stats }: { stats?: { projectsDelivered?: strin
                     <RadioPill name="service" value="Web Development" label="Web Development" selected={service} onChange={setService} />
                     <RadioPill name="service" value="Mobile Apps" label="Mobile Apps" selected={service} onChange={setService} />
                     <RadioPill name="service" value="Machine Learning" label="Machine Learning" selected={service} onChange={setService} />
-                    <RadioPill name="service" value="Desktop Software" label="Desktop Software" selected={service} onChange={setService} />
-                    <RadioPill name="service" value="UI/UX Design" label="UI/UX Design" selected={service} onChange={setService} />
+                    <RadioPill name="service" value="Desktop Application" label="Desktop Application" selected={service} onChange={setService} />
                     <RadioPill name="service" value="All of the above" label="All of the above" selected={service} onChange={setService} />
                   </div>
                 </div>
