@@ -135,10 +135,10 @@ export default function Navbar() {
     <header ref={container}>
       <nav 
         id="main-navbar" 
-        className={`w-full fixed top-0 left-0 z-[100] transition-all duration-500 pointer-events-auto flex justify-center
+        className={`fixed left-1/2 -translate-x-1/2 z-[100] transition-all duration-700 pointer-events-auto flex justify-center
           ${(hasScrolled && !isMenuOpen) 
-            ? 'py-4 bg-[#F6F0E9]/80 backdrop-blur-lg border-b border-[#2B180A]/5 shadow-sm' 
-            : 'py-8 bg-transparent'
+            ? 'top-6 w-[calc(100%-48px)] max-w-[1200px] py-4 bg-[#F6F0E9]/30 backdrop-blur-[28px] border border-white/20 border-t-white/50 shadow-[0_12px_40px_0_rgba(43,24,10,0.12)] rounded-[32px]' 
+            : 'top-0 w-full py-10 bg-transparent border-transparent'
           }`}
       >
         <div className="w-full max-w-[1200px] px-8 flex items-center justify-between relative">
